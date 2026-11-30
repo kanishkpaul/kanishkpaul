@@ -1,8 +1,10 @@
 ## experience
 
-- research (indic llms) @ jadavpur university
-- ex - design partner @ unify ai (yc w23)
-- ex - humanoid robotics @ heritage institute of technology
+- research (indic llms) @ jadavpur university (+ technical university of munich) (manuscript in review)
+- fellow (founding cohort) @ rionium
+- ex - data engineer (reverse engineering games -> ai training data) @ stealth ai lab (paris)
+- ex - design partner & open source contributor @ unify ai (yc w23)
+- ex - humanoid robotics researcher @ heritage institute of technology
 
 ## research
 
